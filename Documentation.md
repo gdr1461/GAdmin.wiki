@@ -1,5 +1,5 @@
 # First time here
-We recommend you to first visit [Getting Started](), before getting deeper into the logic.
+We recommend you to first visit [Getting Started](https://github.com/gdr1461/GAdmin/wiki/Getting-Started), before getting deeper into the logic.
 <br /><br />
 # ServerCommand Layout `table` `Dictionary`
 - **ServerCommand Layout** is the important thing to make **Custom Command**.
@@ -47,7 +47,7 @@ Determines if the command will run again after player's death or not.
 Returns command to the client. Mostly useless.
 
 ## ClientOnly `boolean`
-Determines if the command is located at the `ClientCommands` and has [ClientCommand Layout]().
+Determines if the command is located at the `ClientCommands` and has [ClientCommand Layout](https://github.com/gdr1461/GAdmin/wiki/Documentation#clientcommand-layout-key--value-dictionary).
 
 ## CallerClient `boolean`
 Determines if the command will run only on caller's computer. <br />
@@ -56,7 +56,7 @@ If false and `Argument[1]` is a `Player`, will run on this player's computer.
 ## Arguments `array`
 Arguments of the command. <br />
 Will give `Arguments` as an array as a second argument in `UnDo`, `Function`, `PreFunction` functions. <br />
-See more about arguments [here]().
+See more about arguments [here](https://github.com/gdr1461/GAdmin/wiki/Documentation#arguments-string).
 
 ## References `array`
 Will replace argument's name into the one, located here. <br />
@@ -118,7 +118,7 @@ If `UnDo` set to `false` on the `ServerCommand Layout`, no need to have it here.
 <br /><br /><br /><br />
 # Arguments `string`
 An array, that will be second argument for the `UnDo`, `Function` and `PreFunction` of the command. Arguments will be placed order exactly like you placed them in the `ServerCommand Layout` `Arguments` table. <br />
-Needs to have [Argument Types]() to work properly. <br />
+Needs to have [Argument Types](https://github.com/gdr1461/GAdmin/wiki/Documentation#argument-types-symbol) to work properly. <br />
 On the moment there's 7 arguments. <br />
 Here's what they return in an array:
 
