@@ -2,6 +2,15 @@
 If you are first time here, we recommend you to view [GAdmin Github](https://github.com/gdr1461/GAdmin) page and read text below.
 <br /><br />
 <br /><br />
+# Meta and Default
+- Seen `meta` and `default` signs in `functions` in documentation? It's actually really easy to understand them:
+
+## `meta`
+Indicates that function needs to be called using `colon`. (Example: `API:GetBanlist()`).
+
+## `default`
+Indicates that function needs to be called using `dot`. (Example: `DataStoreLoader.Load()`).
+<br /><br />
 # Addons
 - Main way of making your own addons for the GAdmin.
 - List of objects inside of `GAdminLoader/Addons`:
