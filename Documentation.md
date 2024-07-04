@@ -210,17 +210,17 @@ end)
 ```
 `RunOnComplete` method runs **after** GAdmin has been fully configurated. <br />
 
-## :TriggerCommand()
+## TriggerCommand `meta`
 Arguments: `Caller: Player`, `Command: string`, `Arguments: array`. <br />
 Arguments is an array table, which must contain arguments that was written in [ServerCommand Layout](https://github.com/gdr1461/GAdmin/wiki/Documentation#servercommand-layout-table-dictionary). <br />
 If you don't actually want to type arguments yourself, use method `:ParseMessage()` of Parser.
 
-## :ParseMessage()
+## ParseMessage `meta`
 Arguments: `Caller: Player`, `Message: string`, `NoPrefix: boolean`. <br />
 `Message` - String of commands and arguments. Example: `;kill me ;view me ;god me`. <br />
 `NoPrefix` - If set to `true`, you can type commands in `Message` without prefixes. (Example: `kill me view me god me`) <br /> <br />
 Returns `MessageData` type, that can be used in `:TriggerCommands()` method of Parser.
 
-## :TriggerCommands()
+## TriggerCommands `meta`
 Arguments: `Caller: Player`, `Data: MessageData`. <br />
 Used to trigger one command, or multiple of them.
