@@ -183,3 +183,44 @@ If filtering failed, will return `[Unable to filter]` as a string.
 ## 6. `+`
 Only works with `Rank` argument. <br />
 Rank can't be higher or equal to **player**'s rank.
+<br /><br /><br /><br />
+# Parser `Module` `Server`
+If you ever wanted to run a command in your own script, `:GetParser()` method will help you. <br />
+`:GetParser()` method is located at [MainModule](https://github.com/gdr1461/GAdmin/wiki/Getting-Started#mainmodule) of the `GAdmin`. <br /><br />
+Example:
+```luau
+task.wait(.5)
+local GAdmin = require(_G.GAdmin)
+local Parser = GAdmin:GetParser()
+```
+You need to use `task.wait()` in the start for `GAdmin` to appear in the [_G](https://create.roblox.com/docs/reference/engine/globals/LuaGlobals#_G). <br />
+But how to actually use `Parser`?<br /><br />
+Main method of Parser is `:TriggerCommand(Caller, Command, Arguments)`. <br />
+But `Player` is the first argument, so you need to use method `:RunOnComplete()` of `MainModule`:
+```luau
+task.wait(.5)
+local GAdmin = require(_G.GAdmin)
+local Parser = GAdmin:GetParser()
+
+GAdmin:RunOnComplete(function()
+	for i, player in ipairs(game.Players:GetPlayers()) do
+		Parser:TriggerCommand(player, "about", {player})
+	end
+end)
+```
+`RunOnComplete` method runs **after** GAdmin has been fully configurated. <br />
+
+## :TriggerCommand()
+Arguments: `Caller: Player`, `Command: string`, `Arguments: array`. <br />
+Arguments is an array table, which must contain arguments that was written in [ServerCommand Layout](https://github.com/gdr1461/GAdmin/wiki/Documentation#servercommand-layout-table-dictionary). <br />
+If you don't actually want to type arguments yourself, use method `:ParseMessage()` of Parser.
+
+## :ParseMessage()
+Arguments: `Caller: Player`, `Message: string`, `NoPrefix: boolean`. <br />
+`Message` - String of commands and arguments. Example: `;kill me ;view me ;god me`. <br />
+`NoPrefix` - If set to `true`, you can type commands in `Message` without prefixes. (Example: `kill me view me god me`) <br /> <br />
+Returns `MessageData` type, that can be used in `:TriggerCommands()` method of Parser.
+
+## :TriggerCommands()
+Arguments: `Caller: Player`, `Data: MessageData`. <br />
+Used to trigger one command, or multiple of them.
