@@ -1,9 +1,5 @@
 # Explanation
-- What **meta** means? <br />
-It means that function must be called with colon, like this: `API:GetBanlist()`.
-
-- What **default** means? <br />
-It means that function must be called with a dot, like this: `API.ClientCall()`
+- [About Meta and Default](https://github.com/gdr1461/GAdmin/wiki/Getting-Started#meta-and-default)
 
 ## GetPlayer `meta`
 Arguments: `Name: string` <br />
