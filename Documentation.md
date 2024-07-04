@@ -219,7 +219,11 @@ If you don't actually want to type arguments yourself, use method `:ParseMessage
 Arguments: `Caller: Player`, `Message: string`, `NoPrefix: boolean`. <br />
 `Message` - String of commands and arguments. Example: `;kill me ;view me ;god me`. <br />
 `NoPrefix` - If set to `true`, you can type commands in `Message` without prefixes. (Example: `kill me view me god me`) <br /> <br />
-Returns `MessageData` type, that can be used in `:TriggerCommands()` method of Parser.
+Returns `MessageData` type, that can be used in `:TriggerCommands()` method of Parser:
+```luau
+local MessageData = Parser:ParseMessage(Caller, "fly", true)
+Parser:TriggerCommands(Caller, MessageData)
+```
 
 ## TriggerCommands `meta`
 Arguments: `Caller: Player`, `Data: MessageData`. <br />
