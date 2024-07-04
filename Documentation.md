@@ -210,6 +210,7 @@ end)
 ```
 `RunOnComplete` method runs **after** GAdmin has been fully configurated. <br />
 
+[About Meta](https://github.com/gdr1461/GAdmin/wiki/Getting-Started#meta-and-default) <br />
 ## TriggerCommand `meta`
 Arguments: `Caller: Player`, `Command: string`, `Arguments: array`. <br />
 Arguments is an array table, which must contain arguments that was written in [ServerCommand Layout](https://github.com/gdr1461/GAdmin/wiki/Documentation#servercommand-layout-table-dictionary). <br />
