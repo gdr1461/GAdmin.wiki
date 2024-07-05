@@ -183,6 +183,23 @@ If filtering failed, will return `[Unable to filter]` as a string.
 ## 6. `+`
 Only works with `Rank` argument. <br />
 Rank can't be higher or equal to **player**'s rank.
+
+## 7. `:`
+Only works with `Object` argument. <br />
+Object must be certain class. <br />
+Example:
+```lua
+"Object:Folder"
+"Object:Part"
+```
+
+## 8. "|"
+one argument can be multiple arguments and types. <br />
+Example:
+```lua
+"string#|number;"
+"Stat?|Tool;"
+```
 <br /><br /><br /><br />
 # Parser `Module` `Server`
 If you ever wanted to run a command in your own script, `:GetParser()` method will help you. <br />
@@ -214,15 +231,26 @@ end)
 ## TriggerCommand `meta`
 Arguments: `Caller: Player`, `Command: string`, `Arguments: array`. <br />
 Arguments is an array table, which must contain arguments that was written in [ServerCommand Layout](https://github.com/gdr1461/GAdmin/wiki/Documentation#servercommand-layout-table-dictionary). <br />
-If you don't actually want to type arguments yourself, use method `:ParseMessage()` of Parser.
+If you don't actually want to type arguments yourself, use method `:Parse()` of Parser.
 
-## ParseMessage `meta`
+## ParseMessage `meta` `Deprecated`
+It's `Deprecated` because it can identify `string` argument as another command. Use `:Parse()` instead. <br /> <br />
 Arguments: `Caller: Player`, `Message: string`, `NoPrefix: boolean`. <br />
 `Message` - String of commands and arguments. Example: `;kill me ;view me ;god me`. <br />
 `NoPrefix` - If set to `true`, you can type commands in `Message` without prefixes. (Example: `kill me view me god me`) <br /> <br />
 Returns `MessageData` type, that can be used in `:TriggerCommands()` method of Parser:
 ```luau
 local MessageData = Parser:ParseMessage(Caller, "fly", true)
+Parser:TriggerCommands(Caller, MessageData)
+```
+
+## Parse `meta`
+Arguments: `Caller: Player`, `Message: string`, `IgnoreCustomPrefix: boolean`. <br />
+`Message` - String of commands and arguments. Example: `;kill me ;view me ;god me`. <br />
+`IgnoreCustomPrefix` - Automaticly sets prefix in the message to default prefix (`Settings.DefaultPrefix`). <br /> <br />
+Returns `MessageData` type, that can be used in `:TriggerCommands()` method of Parser:
+```luau
+local MessageData = Parser:Parse(Caller, ";fly", true)
 Parser:TriggerCommands(Caller, MessageData)
 ```
 
