@@ -1,5 +1,5 @@
 # Introduction
-Packages were introduced in GAdmin [v1.0.0](https://github.com/gdr1461/GAdmin/releases/tag/v1.1.0), as a new way to pack your addons into one folder.
+Packages were introduced in GAdmin [v1.1.0](https://github.com/gdr1461/GAdmin/releases/tag/v1.1.0), as a new way to pack your addons into one folder.
 <br /><br />
 # How to use
 It is quite easy to use, just copy `GAdminLoader/Addons/Packs/PackageTemplate`, and paste it into `GAdminLoader/Addons/Packs`. <br />
