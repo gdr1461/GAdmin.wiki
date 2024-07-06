@@ -74,3 +74,9 @@ Table of settings, given to `Input Window`. <br /> <br />
 ## InputData `table` `Dictionary`
 `DefaultInput: string` - Default text, written in the textbox. <br />
 `OnChange: (Data: WindowFunctions, Input: string)` - Function, that is called whenever user leaves from textbox.
+<br /><br /><br /><br />
+# TopBar Reference `Client`
+Reference to the GAdmin's [TopBar](https://devforum.roblox.com/t/v3-topbarplus-v300-construct-intuitive-topbar-icons-customise-them-with-themes-dropdowns-captions-labels-and-much-more/1017485). <br />
+![image](https://github.com/gdr1461/GAdmin/assets/114087549/057feba9-1590-4dc7-b78c-41473d5e6cb3)
+
+See methods [here](https://1foreverhd.github.io/TopbarPlus/api/)
