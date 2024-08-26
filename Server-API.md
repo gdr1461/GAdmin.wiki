@@ -36,6 +36,10 @@ Returns player's rank number. (1 - 5)
 Arguments: `UserId: number` <br />
 Returns player's rank number from userid. Useful if player is offline.
 
+## GetStat `meta`
+Arguments: `player: Player`, `Name: string` <br />
+Returns player's statistic from leaderstats if it exists.
+
 ## GetUserSettings `meta`
 Arguments: `player: Player` <br />
 Returns dictionary table, which contains: <br />
