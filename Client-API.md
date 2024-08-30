@@ -11,6 +11,14 @@ local API = Framework:GetAPI()
 ```
 
 `Client API` has many useful methods: <br />
+## ConvertUDim `meta`
+Arguments: `Mode: "Scale" | "Offset"`, `Udim: UDim2`. <br />
+Converts Offset to Scale and Scale to Offset.
+
+## GetFrameMousePosition `meta`
+Arguments: `Gui: ScreenGui`, `Frame: GuiObject`, `Offset: {X: number, Y: number}?`. <br />
+Returns `UDim2` of mouse position.
+
 ## GetTopBar `meta`
 Arguments: `None`. <br />
 Returns [TopBar Reference](https://github.com/gdr1461/GAdmin/wiki/Instances#topbar-reference-client), yields until it is created.
@@ -26,6 +34,20 @@ Creates [Notify Instance](https://github.com/gdr1461/GAdmin/wiki/Instances#notif
 `Text` - Text of notification. <br />
 `Timer` - Number of seconds notification will live. <br />
 `OnInteract` - If specified, will make [Notify Instance](https://github.com/gdr1461/GAdmin/wiki/Instances#notify-instance-client) clickable.
+
+## CreateHoverInfo `meta`
+Arguments: `Object: GuiObject`, `Text: string`. <br />
+Creates hover instance. If mouse will be hovered on `Object`, info will be displayed. <br />
+Returns `HoverData`.
+
+## GetMarkdown `meta`
+Arguments: `Button: TextButton`. <br />
+Returns `MarkdownData`.
+
+## CreateMarkdown `meta`
+Arguments: `Button: TextButton`, `OnActivated: function(State: boolean)`, `Info: string?`. <br />
+Creates markdown from `Button`. <br />
+Returns `MarkdownData`.
 
 ## CreateWindow `meta`
 Arguments: `Title: string`, `Data: Dictionary`. <br />
