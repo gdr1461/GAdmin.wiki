@@ -21,6 +21,7 @@ We recommend you to first visit [Getting Started](https://github.com/gdr1461/GAd
   References: array = {"Player", "Studs"},
   ArgPermissions: array = {4},
   
+  Revoke: array = {"UnName", "UnName2"},
   UnDo: (Caller, Arguments) = ...,
   Function: (Caller, Arguments) = ...,
   PreFunction: (Caller, Arguments) = ...,
@@ -65,6 +66,9 @@ All of the names needs to be positioned right as in the `Arguments` array.
 ## ArgPermissions `array`
 Sets rank for usage of the argument. <br />
 All of the numbers needs to be positioned right as in the `Arguments` array.
+
+## Revoke `array`
+Same as `Alias`, but used for `UnDo`.
 
 ## UnDo `function`
 Arguments: `Caller: Player`, `Arguments: array`. <br />
