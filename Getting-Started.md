@@ -57,10 +57,23 @@ end
 <br /><br />
 # MainModule
 - Module, where all of the GAdmin's system are located at.
-- To get it from a different script, you can use `_G.GAdmin`, however, it is needs to be `required`.
 - Get Server API with `MainModule:GetAPI()`.
+- Get Parser with `MainModule:GetParser()`
+<br /><br />
+To get Main Module from a different script, you need to use `_G.GAdmin`.
+```luau
+game.ServerScriptService:GetAttributeChangedSignal("_GAdminLoaded"):Wait()
+print(_G.GAdmin)
+--[[
 
-Isn't recommended to change anything in any of the systems.
+  [Script]: If Main Module is contained as ModuleScript in GAdminLoader, this argument will lead to it.
+  [Loader]: GAdminLoader ModuleScript.
+  [Module]: Required Main Module.
+
+]]
+```
+
+It isn't recommended to change anything in any of the systems.
 <br /><br />
 <br /><br />
 # Settings
