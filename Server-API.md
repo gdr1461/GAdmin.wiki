@@ -1,6 +1,17 @@
 # Explanation
 - [About Meta and Default](https://github.com/gdr1461/GAdmin/wiki/Getting-Started#meta-and-default)
 
+## SetPlayerServerRank `meta`
+> [!WARNING]
+> This method doesn't have any restrictions to the rank given to user.
+
+Arguments: `player: Player`, `Rank: number` <br />
+Updates player's rank to another.
+
+```luau
+API:SetPlayerServerRank(player, 4)
+```
+
 ## GetPlayer `meta`
 > [!CAUTION]
 > This method is deprecated. Use `GlobalAPI:GetPlayer` instead.
